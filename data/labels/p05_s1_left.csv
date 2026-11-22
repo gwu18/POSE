@@ -1,0 +1,11 @@
+start_s,end_s,label
+16.591,80.977,good
+88.583,140.977,forward_head+rounded_shoulders
+151.591,185.977,good
+193.434,245.977,forward_head+perched_edge
+254.666,305.977,rounded_shoulders
+315.322,365.977,perched_edge
+373.754,425.977,forward_head
+434.522,485.977,slouched
+495.583,545.977,transient
+555.183,605.977,forward_head+rounded_shoulders+slouched
