@@ -1,0 +1,13 @@
+{
+  "total_images": 273,
+  "class_counts": {
+    "good": 100,
+    "forward_head": 65,
+    "slouched": 103,
+    "uncertain": 5
+  },
+  "source_good_retained": 97,
+  "bad_revised_to_good": 3,
+  "sideways_files_preserved": 62,
+  "augmented_images": 0
+}

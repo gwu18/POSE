@@ -1,0 +1,5 @@
+start_s,end_s,label
+0.000000,16.200000,trunk_forward
+16.200000,18.200000,trunk_left
+18.200000,20.200000,trunk_right
+20.200000,29.600000,good
