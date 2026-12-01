@@ -1,3 +1,6 @@
+# Documentation Report PDF
+# https://docs.google.com/document/d/1j0sqshtaLDEFtlAOl1VL8kEpE0WLwYrkwg3YakB1hAA/edit?usp=sharing
+
 # P.O.S.E. — Posture Optimizer & Support Engine
 
 A side-view phone camera feeds **MediaPipe Pose** (Model C), which produces 33 landmarks. Those go to the **TCN** (Model A), which classifies posture over a 3-second window. An alert engine then triggers haptics and audio, and **Gemini** (Model B) writes the feedback text.
